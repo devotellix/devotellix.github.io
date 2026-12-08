@@ -1,0 +1,15 @@
+[
+  {
+    "appVersion" : "1.0",
+    "date" : "2026-12-08T09:00:15Z",
+    "engine" : "XML-Schema und Schematron",
+    "hash" : "02809c018fa0a7d8cb06e19648d615abd891f4854a0169b06a76332c2a71be30",
+    "messages" : [
+
+    ],
+    "passed" : true,
+    "profile" : "XRechnung 3.0.2 (UBL)",
+    "rules" : "KoSIT 2026-08-31 · XRechnung 3.0.2 · EN 16931 1.3.16 · Factur-X 1.09.2 · SaxonC-HE 13.1.1",
+    "status" : "Technische Prüfung bestanden"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "appVersion" : "1.0",
+    "date" : "2026-12-08T09:00:16Z",
+    "engine" : "PDF\/A-3b (veraPDF 1.30.4), XMP, XML-Zuordnung, Sichttext, XML-Schema und Schematron",
+    "hash" : "df8c7705aba090ee85611880589da02914798b38715ca06753668711896f2603",
+    "messages" : [
+
+    ],
+    "passed" : true,
+    "profile" : "ZUGFeRD 2.5.2 · EN 16931",
+    "rules" : "KoSIT 2026-08-31 · XRechnung 3.0.2 · EN 16931 1.3.16 · Factur-X 1.09.2 · SaxonC-HE 13.1.1",
+    "status" : "Technische Prüfung bestanden"
+  }
+]
