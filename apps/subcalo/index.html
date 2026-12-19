@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subcalo · Fix subtitle delay in SRT and VTT files on Mac</title>
+<meta name="description" content="Fix early or late subtitles, correct drift with two lines and save a separate SRT or WebVTT file. Subcalo works offline on your Mac.">
+<link rel="canonical" href="https://devotellix.github.io/apps/subcalo/">
+<link rel="alternate" hreflang="en" href="https://devotellix.github.io/apps/subcalo/">
+<link rel="alternate" hreflang="fr" href="https://devotellix.github.io/apps/subcalo/fr/">
+<link rel="alternate" hreflang="x-default" href="https://devotellix.github.io/apps/subcalo/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Subcalo · Fix subtitle delay in SRT and VTT files on Mac">
+<meta property="og:description" content="Fix early or late subtitles, correct drift with two lines and save a separate SRT or WebVTT file. Subcalo works offline on your Mac.">
+<meta property="og:url" content="https://devotellix.github.io/apps/subcalo/">
+<meta property="og:image" content="https://devotellix.github.io/apps/subcalo/subcalo.jpg">
+<meta property="og:locale" content="en_US">
+</head>
+<body>
+<header>
+<a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">Subcalo</a>
+<nav aria-label="Main navigation"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a class="lang" href="fr/" hreflang="fr" lang="fr">Français</a></nav>
+</header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">Subcalo for macOS 14+</p>
+<h1>Subtitles out of sync?</h1>
+<p class="intro">Move subtitles earlier or later, then save a corrected SRT or VTT file for your next viewing. Your original stays intact.</p>
+<a class="cta" href="#guide">How to fix the timing ↓</a>
+<p class="info">Works offline on your Mac. No account or ads.</p></div>
+<figure><a href="subcalo.jpg"><img width="1550" height="1000" alt="Subcalo moves the line “Look, the lighthouse is on.” from 00:12:18.000 to 00:12:19.500." src="subcalo.jpg"></a>
+<figcaption>1.5 seconds early? Select <strong>Later</strong> and set the shift to <strong>+1.500 s</strong>.</figcaption></figure>
+</section>
+<section class="guide" id="guide">
+<p class="eyebrow">Timing guide</p><h2>How to fix subtitle delay on a Mac</h2>
+<ol class="steps">
+<li><h3>Check two scenes</h3><p>Set your player’s subtitle delay to zero. Pick one line near the start and one near the end. Note the time you hear each line. Open your external subtitle file in Subcalo with <kbd>⌘O</kbd>.</p></li>
+<li><h3>Adjust the timing</h3><p>If the gap is constant, use <strong>Shift</strong>. For text that appears 350 milliseconds late, enter <code>-0.350</code> to move it earlier.</p>
+<p>If the gap grows, choose <strong>Two anchors</strong>. In the list, click A on the first line you timed and B on the second. Enter the start times you heard. Subcalo adjusts the whole file, including lines before A and after B.</p></li>
+<li><h3>Save a separate copy</h3><p>Check the middle and the final line, then press <kbd>⌘S</kbd>. Pick a folder and open the new file in your player with its delay still set to zero. Each saved copy gets its own name.</p></li>
+</ol>
+<h3>Do I need to open the video?</h3>
+<p>Keep the video in your usual player. You supply the times. Subcalo reads external SubRip (.srt) and WebVTT (.vtt) files, up to 16 MiB and 100,000 cues. It doesn’t listen to audio. A sudden jump after a scene was cut may require a different subtitle file.</p>
+<a class="more" href="support.html">Keyboard shortcuts and troubleshooting →</a>
+</section></main>
+<footer><span>© 2026 Devotellix</span><nav aria-label="Footer"><a href="./">Subcalo</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></footer>
+</body></html>

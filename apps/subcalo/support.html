@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subcalo support · Sync SRT and WebVTT subtitles on Mac</title>
+<meta name="description" content="Learn which way to shift your subtitles, how to select two anchors, where to find saved copies and how to contact Devotellix.">
+<link rel="canonical" href="https://devotellix.github.io/apps/subcalo/support.html">
+<link rel="alternate" hreflang="en" href="https://devotellix.github.io/apps/subcalo/support.html">
+<link rel="alternate" hreflang="fr" href="https://devotellix.github.io/apps/subcalo/fr/support.html">
+<link rel="alternate" hreflang="x-default" href="https://devotellix.github.io/apps/subcalo/support.html">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Subcalo support · Sync SRT and WebVTT subtitles on Mac">
+<meta property="og:description" content="Learn which way to shift your subtitles, how to select two anchors, where to find saved copies and how to contact Devotellix.">
+<meta property="og:url" content="https://devotellix.github.io/apps/subcalo/support.html">
+<meta property="og:image" content="https://devotellix.github.io/apps/subcalo/subcalo.jpg">
+<meta property="og:locale" content="en_US">
+</head>
+<body>
+<header>
+<a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">Subcalo</a>
+<nav aria-label="Main navigation"><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a><a class="lang" href="fr/support.html" hreflang="fr" lang="fr">Français</a></nav>
+</header>
+<main class="article"><p class="eyebrow">Subcalo · Support</p><h1>Sync your subtitles on Mac</h1>
+<p>Open one external subtitle file with <kbd>⌘O</kbd> or drag it into Subcalo. Use your video player to find the start of a line. The lighthouse in Subcalo is an illustration.</p>
+<h2>Which way do I move the text?</h2>
+<p>If the text appears 1.5 seconds before the voice, type <code>+1.5</code> in Shift. If it appears 1.5 seconds late, type <code>-1.5</code>. Earlier and Later use the selected step size. Compare both times before saving.</p>
+<h2>What if the delay gets worse?</h2>
+<ol><li>Find two lines far apart with <kbd>⌘F</kbd>. Search by phrase or position in the list. Return shows a match in context.</li><li>Choose Two anchors. In the list, click A on the first line you timed and B on the second. Enter the two desired start times in order.</li><li>Check a line in the middle and the final line with <kbd>⌘⌥↓</kbd>. The adjustment changes the whole file, even outside the anchors. A scene removed from the movie can still leave a local mismatch.</li></ol>
+<h2>Where is my copy?</h2>
+<p>Choose Save a Copy with <kbd>⌘S</kbd> and select a folder on the first export. You can use <kbd>⇧⌘S</kbd> to change folders. The app creates <code>Film.synced.srt</code>, then <code>Film.synced-2.srt</code> if needed. A search filter never shortens the export. Select the new file in your player.</p>
+<h2>Why can’t I open or save a file?</h2>
+<p>Use local .srt or .vtt files up to 16 MiB and 100,000 cues. WebVTT needs UTF-8. For SRT, UTF-8 is recommended. UTF-16 requires a byte order mark. If accents look wrong, convert a separate copy from its known encoding to UTF-8 and reopen it.</p>
+<p>Use a blank line between cues. Inline karaoke times and HLS timestamp maps are unsupported. Keep all times between 00:00:00.000 and 99:59:59.999. If the first line would start before zero, reduce the shift. If saving fails, try a writable local folder.</p>
+<h2>How can I adjust the timing with the keyboard?</h2><p>In Shift, use <kbd>⌥⌘←</kbd> for Earlier and <kbd>⌥⌘→</kbd> for Later. These shortcuts are disabled in Two anchors so your adjustment stays intact. Use <kbd>⌥⌘Z</kbd> to undo an adjustment.</p>
+<h2>Contact Devotellix</h2><p>Send your macOS and Subcalo versions, the file format and the exact message to <a href="mailto:contact.devotellix@gmail.com">contact.devotellix@gmail.com</a>. Leave out personal files, names and subtitle text.</p>
+</main>
+<footer><span>© 2026 Devotellix</span><nav aria-label="Footer"><a href="./">Subcalo</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav></footer>
+</body></html>
