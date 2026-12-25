@@ -1,0 +1,50 @@
+:root {
+    color-scheme: light dark;
+    --paper: oklch(98.4% .009 88);
+    --ink: oklch(27% .023 162);
+    --green: oklch(39% .082 165);
+    --line: oklch(83% .024 152);
+    --peach: oklch(89% .070 49);
+    --focus: oklch(45% .130 43);
+    background-color: var(--paper);
+    color: var(--ink);
+    font: 106.25% / 1.6 system-ui, sans-serif;
+    -webkit-text-size-adjust: 100%;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --paper: oklch(20% .018 162);
+        --ink: oklch(95% .010 85);
+        --green: oklch(85% .08 156);
+        --line: oklch(43% .035 155);
+        --peach: oklch(35% .06 40);
+        --focus: oklch(86% .09 50);
+    }
+}
+body { max-inline-size: 66ch; margin: auto; padding: 0 5vw; overflow-wrap: anywhere; }
+header, footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .3em 1em;
+    padding-block: .8rem;
+}
+header { border-bottom: 1px solid var(--line); }
+header strong { font: 740 1.375rem / 1.2 ui-rounded, system-ui, sans-serif; color: var(--green); }
+header a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+footer { margin-top: 3rem; padding-bottom: 2rem; border-top: 1px solid var(--line); }
+h1, h2 { font-family: ui-rounded, system-ui, sans-serif; text-wrap: balance; }
+h1 { margin: 2.25rem 0 .65rem; font-size: 2.2rem; line-height: 1.12; letter-spacing: -.025em; }
+h2 { margin: 2rem 0 .6rem; font-size: 1.3rem; line-height: 1.28; }
+p { margin: 0 0 .85rem; }
+ol { padding-inline-start: 1.55rem; margin-block: .55rem; }
+li { padding-inline-start: .2rem; margin-bottom: .5rem; }
+li::marker { color: var(--green); font-weight: 720; }
+a { color: var(--green); font-weight: 600; text-decoration-thickness: .085em; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .14em; }
+a:active, a:focus-visible { background: var(--peach); }
+a:focus-visible { outline: .16rem solid var(--focus); outline-offset: .12em; }
+mark { color: var(--ink); background: var(--peach); padding-inline: .12em; }
+time { color: var(--green); }
+@media (max-width: 24rem) { h1 { font-size: 1.85rem; margin-top: 1.6rem; } }
