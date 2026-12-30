@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Tafsil · Patrons de couture sur iPhone, iPad et Mac</title>
+<meta name="description" content="Découvrez les pièces du patron, le tracé guidé et le plan de coupe de Tafsil. Préparez une jupe, un cabas ou une pochette à vos mesures et imprimez en A4 ou A0.">
+<link rel="canonical" href="https://devotellix.github.io/apps/tafsil/">
+<link rel="icon" href="tafsil.webp">
+<meta property="og:image" content="https://devotellix.github.io/apps/tafsil/mac-fr.webp">
+<meta property="og:title" content="Tafsil · Patrons de couture">
+<style>
+*{box-sizing:border-box}
+:root{--cloth:oklch(33% .051 192);--paper:oklch(98.4% .009 85);--ink:oklch(29% .044 188);--stitch:oklch(84% .089 62);font:106.25%/1.53 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+body,figure,h1,h2,p{margin:0}
+a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px}
+a:focus-visible{outline:solid 2px currentColor;outline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+header,.intro,.text,footer{width:min(92%,1200px);margin:auto}
+header,footer,.brand,nav,.note{display:flex;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1rem 0;gap:.45rem}
+.brand{font:italic bold 2rem/1 Georgia,serif;gap:.55rem;letter-spacing:-.04em}
+.brand img{border-radius:23%}
+nav{gap:clamp(.65rem,2.2vw,2rem);font-size:.9rem}
+nav a{text-decoration:none;padding:.55rem 0}
+nav a:hover,body:not(:has(article:target)) a[href="#fr"]{text-decoration:underline}
+section.hero{position:relative;background:var(--cloth);color:var(--paper);isolation:isolate;overflow:hidden}
+.hero:after,.hero:before{content:"";position:absolute;inset:10px 0 auto;height:0;border-top:1px dashed #e6d3ac75;z-index:-1}
+.hero:after{inset:auto 0 10px}
+.draft{position:absolute;height:100%;width:100%;inset:0;pointer-events:none;z-index:-1;color:#f7d8a844}
+.intro{padding:clamp(1.7rem,3vw,2.7rem) 0 2rem;text-align:center}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2rem,4.7vw,4.3rem);margin-bottom:clamp(.9rem,2vw,1.7rem)}
+h2{font-size:clamp(1.52rem,2.5vw,2rem);margin-bottom:.55em}
+[dir=rtl] :is(h1,h2){line-height:1.45;letter-spacing:normal;font-family:system-ui,sans-serif;font-weight:650}
+.shots svg,.note{color:var(--stitch)}
+.note{gap:.65em;justify-content:center;font-size:.95rem;margin-top:1.2rem}
+.note b{font-weight:550;color:var(--paper)}
+.note i{width:4px;height:4px;background:currentColor;border-radius:50%}
+.text{display:grid;grid-template-columns:1fr 1fr;gap:2rem 6%;padding:clamp(1.7rem,3.8vw,3rem) 0}
+.text p{max-width:62ch}
+footer{border-top:1px dashed #42645980;font-size:.93rem;gap:.8rem 1.7rem;justify-content:flex-start;padding-bottom:2rem}
+footer span{margin-inline-start:auto}
+article{display:none;scroll-margin-block-start:13rem}
+article:target,main:not(:has(article:target)) article:first-child{display:block}
+@media(max-width:760px){.text{grid-template-columns:1fr;gap:1.5rem}header{justify-content:center;gap:0 .7rem}nav{justify-content:space-between;gap:.65rem;max-width:100%;font-size:.84rem}header{padding:.75rem 0}.brand{font-size:1.7rem}.brand img{width:34px;height:34px}}
+@media(max-width:580px){header{flex-direction:column;gap:.2rem;padding-bottom:.25rem}nav{width:100%;font-size:clamp(.76rem,3.3vw,.93rem);gap:0}h1{font-size:clamp(1.65rem,7.25vw,2.3rem)}.intro{padding-bottom:1.5rem}.note{font-size:.8rem;gap:.5em;margin-top:.85rem}.intro .shots{grid-template-columns:46fr 75fr;gap:14px 18px;max-width:min(76vw,355px)}.intro .shots a:last-child{grid-column:span 2}.intro .shots span{font-size:.88rem;margin-bottom:.45em}footer span{margin-inline-start:0}}
+@media(max-width:355px){.note i{display:none}.note{flex-direction:column;gap:0}}
+@media print{nav,.draft,.shots svg{display:none}.hero{print-color-adjust:exact}}
+
+article[tabindex="-1"]:focus{outline:none}
+.shots{display:grid;grid-template-columns:46fr 75fr 160fr;gap:clamp(10px,2.1vw,30px);margin-inline:auto}
+.shots a{min-width:0;text-decoration:none;color:inherit;display:block;cursor:zoom-in}
+.shots span{display:flex;align-items:center;justify-content:center;gap:.45em;font:600 clamp(.85rem,1.35vw,1.12rem)/1.3 system-ui,sans-serif;margin-bottom:.75em}
+.shots img{display:block;width:100%;height:auto;border-radius:clamp(3px,.6vw,10px);box-shadow:0 6px 16px #04201c2b}
+.shots a:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:.2em}
+.shots a:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+@media(max-width:420px){.shots span{font-size:.77rem;gap:.25rem}.shots svg{width:13px}}
+body:has(#fr:target) a[href="#fr"]{text-decoration:underline}body:has(#en:target) a[href="#en"]{text-decoration:underline}body:has(#ar:target) a[href="#ar"]{text-decoration:underline}body:has(#es:target) a[href="#es"]{text-decoration:underline}body:has(#it:target) a[href="#it"]{text-decoration:underline}</style></head>
+<body><header><div class="brand"><img width="44" height="44" src="tafsil.webp" alt="">Tafsil</div><nav aria-label="Langues"><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a></nav></header>
+<main>
+<article lang="fr" id="fr" dir="ltr" tabindex="-1">
+<section class="hero"><svg aria-hidden="true" class="draft" viewBox="0 0 1400 650" preserveAspectRatio="xMidYMin slice" fill="none" stroke="currentColor"><path d="M-20 435Q128 370 95 226T181 55L471 -8M1420 424C1270 280 1510 99 1080 -10"/><path stroke-dasharray="6 6" d="M-20 451Q140 380 108 226T181 68L539 -10M1420 446C1250 298 1490 103 1020 -10"/><path d="M165 49v24m-12-12h24M1240 35v24m-12-12h24"/></svg><div class="intro">
+<h1>Du tracé à la coupe</h1>
+<figure><div class="shots"><a href="iphone-fr.webp" aria-label="Agrandir · iPhone · Les 11 pièces du chemisier Noura"><span><bdi dir="ltr">iPhone</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="660" height="1435" src="iphone-fr.webp" alt="Les 11 pièces du chemisier Noura" loading="lazy"></a>
+<a href="ipad-fr.webp" aria-label="Agrandir · iPad · Le tracé de l’emmanchure sur quadrillage"><span><bdi dir="ltr">iPad</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1080" height="1440" src="ipad-fr.webp" alt="Le tracé de l’emmanchure sur quadrillage" loading="lazy"></a>
+<a href="mac-fr.webp" aria-label="Agrandir · Mac · Le plan de coupe sur le tissu"><span><bdi dir="ltr">Mac</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1680" height="1050" src="mac-fr.webp" alt="Le plan de coupe sur le tissu" loading="lazy"></a>
+</div><figcaption class="note"><b>Chemisier Noura</b><i></i>Exemple à taille fixe</figcaption></figure>
+</div></section>
+<div class="text"><section><h2>Vos mesures, votre patron</h2><p>Choisissez une jupe froncée, une jupe cercle, un cabas ou une pochette. Saisissez vos mesures en centimètres pour obtenir le tracé et le métrage de tissu estimé.</p></section><section><h2>À imprimer en A4 ou A0</h2><p>Essayez gratuitement les PDF des exemples. Pour vos créations, un achat par dossier débloque les PDF et leurs réimpressions sur cet appareil, sans abonnement.</p></section></div>
+<footer><a href="support.html#fr">Assistance</a><a href="privacy.html#fr">Confidentialité</a><span dir="ltr">Devotellix</span></footer>
+</article>
+<article lang="en" id="en" dir="ltr" tabindex="-1">
+<section class="hero"><svg aria-hidden="true" class="draft" viewBox="0 0 1400 650" preserveAspectRatio="xMidYMin slice" fill="none" stroke="currentColor"><path d="M-20 435Q128 370 95 226T181 55L471 -8M1420 424C1270 280 1510 99 1080 -10"/><path stroke-dasharray="6 6" d="M-20 451Q140 380 108 226T181 68L539 -10M1420 446C1250 298 1490 103 1020 -10"/><path d="M165 49v24m-12-12h24M1240 35v24m-12-12h24"/></svg><div class="intro">
+<h1>From drafting to cutting</h1>
+<figure><div class="shots"><a href="iphone-en.webp" aria-label="Enlarge · iPhone · All 11 pieces of the Noura shirt"><span><bdi dir="ltr">iPhone</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="660" height="1435" src="iphone-en.webp" alt="All 11 pieces of the Noura shirt" loading="lazy"></a>
+<a href="ipad-en.webp" aria-label="Enlarge · iPad · Drafting the armhole on a grid"><span><bdi dir="ltr">iPad</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1080" height="1440" src="ipad-en.webp" alt="Drafting the armhole on a grid" loading="lazy"></a>
+<a href="mac-en.webp" aria-label="Enlarge · Mac · Pattern pieces laid out on fabric"><span><bdi dir="ltr">Mac</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1680" height="1050" src="mac-en.webp" alt="Pattern pieces laid out on fabric" loading="lazy"></a>
+</div><figcaption class="note"><b>Noura shirt</b><i></i>Fixed-size example</figcaption></figure>
+</div></section>
+<div class="text"><section><h2>A pattern in your measurements</h2><p>Choose a gathered skirt, a circle skirt, a tote or a pouch. Enter your measurements in centimetres to see the pattern and an estimate of how much fabric you’ll need.</p></section><section><h2>Print on A4 or A0</h2><p>Try the sample PDFs for free. One purchase per personal project unlocks its PDFs and reprints on this device. No subscription.</p></section></div>
+<footer><a href="support.html#en">Support</a><a href="privacy.html#en">Privacy</a><span dir="ltr">Devotellix</span></footer>
+</article>
+<article lang="ar" id="ar" dir="rtl" tabindex="-1">
+<section class="hero"><svg aria-hidden="true" class="draft" viewBox="0 0 1400 650" preserveAspectRatio="xMidYMin slice" fill="none" stroke="currentColor"><path d="M-20 435Q128 370 95 226T181 55L471 -8M1420 424C1270 280 1510 99 1080 -10"/><path stroke-dasharray="6 6" d="M-20 451Q140 380 108 226T181 68L539 -10M1420 446C1250 298 1490 103 1020 -10"/><path d="M165 49v24m-12-12h24M1240 35v24m-12-12h24"/></svg><div class="intro">
+<h1>من رسم الباترون إلى القصّ</h1>
+<figure><div class="shots"><a href="iphone-ar.webp" aria-label="تكبير · iPhone · قطع قميص نورا الإحدى عشرة"><span><bdi dir="ltr">iPhone</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="660" height="1435" src="iphone-ar.webp" alt="قطع قميص نورا الإحدى عشرة" loading="lazy"></a>
+<a href="ipad-ar.webp" aria-label="تكبير · iPad · رسم حردة الإبط على شبكة مربعات"><span><bdi dir="ltr">iPad</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1080" height="1440" src="ipad-ar.webp" alt="رسم حردة الإبط على شبكة مربعات" loading="lazy"></a>
+<a href="mac-ar.webp" aria-label="تكبير · Mac · توزيع قطع الباترون على القماش"><span><bdi dir="ltr">Mac</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1680" height="1050" src="mac-ar.webp" alt="توزيع قطع الباترون على القماش" loading="lazy"></a>
+</div><figcaption class="note"><b>قميص نورا</b><i></i>مثال بمقاس ثابت</figcaption></figure>
+</div></section>
+<div class="text"><section><h2>باترون بمقاساتك</h2><p>اختاري تنورة مزمومة أو تنورة دائرية أو حقيبة تسوّق أو حافظة. أدخلي مقاساتك بالسنتيمتر لرؤية الباترون وتقدير كمية القماش اللازمة.</p></section><section><h2>طباعة على ورق A4 أو A0</h2><p>جرّبي ملفات PDF للأمثلة مجانًا. لكل مشروع شخصي، تتيح لك عملية شراء واحدة تصدير ملفاته وإعادة طباعتها على هذا الجهاز، من دون اشتراك.</p></section></div>
+<footer><a href="support.html#ar">الدعم</a><a href="privacy.html#ar">الخصوصية</a><span dir="ltr">Devotellix</span></footer>
+</article>
+<article lang="es" id="es" dir="ltr" tabindex="-1">
+<section class="hero"><svg aria-hidden="true" class="draft" viewBox="0 0 1400 650" preserveAspectRatio="xMidYMin slice" fill="none" stroke="currentColor"><path d="M-20 435Q128 370 95 226T181 55L471 -8M1420 424C1270 280 1510 99 1080 -10"/><path stroke-dasharray="6 6" d="M-20 451Q140 380 108 226T181 68L539 -10M1420 446C1250 298 1490 103 1020 -10"/><path d="M165 49v24m-12-12h24M1240 35v24m-12-12h24"/></svg><div class="intro">
+<h1>Del trazado al corte</h1>
+<figure><div class="shots"><a href="iphone-es.webp" aria-label="Ampliar · iPhone · Las 11 piezas de la blusa Noura"><span><bdi dir="ltr">iPhone</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="660" height="1435" src="iphone-es.webp" alt="Las 11 piezas de la blusa Noura" loading="lazy"></a>
+<a href="ipad-es.webp" aria-label="Ampliar · iPad · Trazado de la sisa sobre la cuadrícula"><span><bdi dir="ltr">iPad</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1080" height="1440" src="ipad-es.webp" alt="Trazado de la sisa sobre la cuadrícula" loading="lazy"></a>
+<a href="mac-es.webp" aria-label="Ampliar · Mac · Distribución de las piezas sobre la tela"><span><bdi dir="ltr">Mac</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1680" height="1050" src="mac-es.webp" alt="Distribución de las piezas sobre la tela" loading="lazy"></a>
+</div><figcaption class="note"><b>Blusa Noura</b><i></i>Ejemplo de talla fija</figcaption></figure>
+</div></section>
+<div class="text"><section><h2>Un patrón a tu medida</h2><p>Elige una falda fruncida, una falda circular, un bolso o un estuche. Introduce tus medidas en centímetros para ver el patrón y la cantidad estimada de tela.</p></section><section><h2>Imprime en A4 o A0</h2><p>Prueba gratis los PDF de los ejemplos. Una compra por proyecto personal desbloquea sus PDF y las reimpresiones en este dispositivo, sin suscripción.</p></section></div>
+<footer><a href="support.html#es">Ayuda</a><a href="privacy.html#es">Privacidad</a><span dir="ltr">Devotellix</span></footer>
+</article>
+<article lang="it" id="it" dir="ltr" tabindex="-1">
+<section class="hero"><svg aria-hidden="true" class="draft" viewBox="0 0 1400 650" preserveAspectRatio="xMidYMin slice" fill="none" stroke="currentColor"><path d="M-20 435Q128 370 95 226T181 55L471 -8M1420 424C1270 280 1510 99 1080 -10"/><path stroke-dasharray="6 6" d="M-20 451Q140 380 108 226T181 68L539 -10M1420 446C1250 298 1490 103 1020 -10"/><path d="M165 49v24m-12-12h24M1240 35v24m-12-12h24"/></svg><div class="intro">
+<h1>Dal tracciato al taglio</h1>
+<figure><div class="shots"><a href="iphone-it.webp" aria-label="Ingrandisci · iPhone · Gli 11 pezzi della camicia Noura"><span><bdi dir="ltr">iPhone</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="660" height="1435" src="iphone-it.webp" alt="Gli 11 pezzi della camicia Noura" loading="lazy"></a>
+<a href="ipad-it.webp" aria-label="Ingrandisci · iPad · Il tracciato del giromanica sulla griglia"><span><bdi dir="ltr">iPad</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1080" height="1440" src="ipad-it.webp" alt="Il tracciato del giromanica sulla griglia" loading="lazy"></a>
+<a href="mac-it.webp" aria-label="Ingrandisci · Mac · Piazzamento dei pezzi sul tessuto"><span><bdi dir="ltr">Mac</bdi><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6M10 7v6"/></svg></span><img width="1680" height="1050" src="mac-it.webp" alt="Piazzamento dei pezzi sul tessuto" loading="lazy"></a>
+</div><figcaption class="note"><b>Camicia Noura</b><i></i>Esempio a taglia fissa</figcaption></figure>
+</div></section>
+<div class="text"><section><h2>Un cartamodello su misura</h2><p>Scegli una gonna arricciata, una gonna a ruota, una borsa o una pochette. Inserisci le misure in centimetri per vedere il tracciato e il metraggio stimato del tessuto.</p></section><section><h2>Stampa in A4 o A0</h2><p>Prova gratis i PDF degli esempi. Un acquisto per ogni progetto personale sblocca i PDF e le ristampe su questo dispositivo, senza abbonamento.</p></section></div>
+<footer><a href="support.html#it">Assistenza</a><a href="privacy.html#it">Privacy</a><span dir="ltr">Devotellix</span></footer>
+</article>
+</main></body></html>
